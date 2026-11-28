@@ -1,0 +1,188 @@
+/*General Settings*/
+body {
+  font-family:
+    system-ui,
+    sans serif;
+  line-height: 1.5;
+}
+
+a {
+  color: #1d4ed8;
+  transition: color 0.3s ease;
+}
+
+a:hover,
+a:focus {
+  text-decoration: none;
+  color: #115e59;
+}
+
+/*Timetable*/
+
+table {
+  border-collapse: collapse;
+  border-style: solid;
+  border-width: 0.2rem;
+  background-color: #f8fafc;
+  margin: auto;
+}
+
+th {
+  color: #172554;
+}
+
+th,
+td {
+  border: solid 1.3px black;
+  padding: 0.3rem 1.25rem;
+}
+
+.timetable-priorities {
+  color: #0369a1;
+  font-weight: 500;
+}
+
+caption {
+  color: #172554;
+  font-weight: 700;
+}
+
+.timetable-body {
+  background-color: #dbdcde;
+}
+
+/* PROFILE PAGE*/
+.profilehead {
+  color: #262626;
+  text-align: center;
+  border-bottom: dotted #059669;
+}
+
+.profilehead h1 {
+  color: #2563eb;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-top: 2rem;
+  color: #2563eb;
+}
+
+.profilebody {
+  background-color: #fffbeb;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header nav a {
+  color: rgb(115, 255, 0);
+}
+
+header nav a:hover,
+header nav a:focus {
+  color: #5eead4;
+}
+
+header nav ul {
+  list-style-type: none;
+  background-color: #262626;
+  padding: 20px 20px;
+  border-radius: 20px;
+}
+
+header nav ul li {
+  display: inline-block;
+  margin-right: 25px;
+}
+
+#about {
+  text-align: center;
+}
+
+#about figure img {
+  border: solid 8px #059669;
+  border-radius: 30px;
+  max-width: 100%;
+  width: 22rem;
+  height: auto;
+}
+
+#skills {
+  border-top: dotted #059669;
+  border-bottom: dotted #059669;
+  color: #262626;
+  text-align: center;
+  list-style-type: none;
+}
+
+#skills li {
+  list-style-type: none;
+  background: #e5e7eb;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+#goals {
+  max-width: 900px;
+  margin: auto;
+  padding: 2rem;
+}
+
+#contact {
+  border-top: dotted #059669;
+}
+
+fieldset {
+  border: 5px solid #059669;
+  border-radius: 20px;
+}
+
+fieldset textarea,
+fieldset select,
+fieldset input:not([type="radio"]):not([type="checkbox"]) {
+  border: solid 1px #059669;
+  border-radius: 20px;
+}
+
+fieldset ul li {
+  display: inline-block;
+  margin-right: 25px;
+}
+
+#contact h2,
+#goals h2 {
+  text-align: center;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+/*Forms page*/
+
+.form-personal-details {
+  padding: 5px;
+}
+
+legend {
+  font-size: 1.2rem;
+}
+
+.form-body {
+  background-color: #fffbeb;
+  padding: 20px;
+}
+
+footer {
+  text-align: center;
+}
