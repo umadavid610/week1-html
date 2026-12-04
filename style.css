@@ -7,9 +7,7 @@
 }
 
 body {
-  font-family:
-    system-ui,
-    sans-serif;
+  font-family: system-ui, sans-serif;
   line-height: 1.5;
 }
 
@@ -22,6 +20,10 @@ a:hover,
 a:focus {
   text-decoration: none;
   color: #115e59;
+}
+
+a[target="_blank"]::after {
+  content: "\2197";
 }
 
 /*Timetable*/
@@ -42,6 +44,7 @@ th,
 td {
   border: solid 1.3px black;
   padding: 0.3rem 1.25rem;
+  text-align: center;
 }
 
 .timetable-priorities {
@@ -58,11 +61,18 @@ caption {
   background-color: #dbdcde;
 }
 
+tbody tr:hover {
+  background-color: #e0f2fe;
+} /*highlight on hover*/
+
 /* PROFILE PAGE*/
+
+/*The first two declarations below: ".profilehead" and ".profilehead h1" possess one similar property which could cause conflicts if not for the availability of the CSS specificity. While ".profilehead" has a specificity of 0-1-0, ".profilehead h1" narrows down to 0-1-1. This level of specificity tells the browser to respect the colour preference of the latter.*/
 .profilehead {
   color: #262626;
   text-align: center;
   border-bottom: dotted #059669;
+  background: linear-gradient(to right, #d1fae5, #eff6ff);
 }
 
 .profilehead h1 {
@@ -82,7 +92,7 @@ h2 {
 
 .profilebody {
   background-color: #fffbeb;
-  max-width: 62.5rem;
+  max-width: 62.5rem; /* rem: the width scales with the user's font size */
   margin: 0 auto;
   padding: 1.25rem;
 }
@@ -193,3 +203,9 @@ legend {
 footer {
   text-align: center;
 }
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 3px solid #2563eb;
+} /*user input fields bear a blue solid 3px outline on border on focus*/
